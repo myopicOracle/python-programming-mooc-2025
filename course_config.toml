@@ -471,3 +471,7 @@ checksum = "c4e43deda7163ffa06741f00b3e8abdd"
 [exercises.part06-19_incorrect_lottery_numbers]
 id = 272988
 checksum = "7984bd56e31eb50c346535ae400cf098"
+
+[exercises.part07-01_hypotenuse]
+id = 273042
+checksum = "943685b853591b2b99d26943437ed2e4"
