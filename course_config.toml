@@ -483,3 +483,15 @@ checksum = "cb13f824fcb36019c2d4d7762f2ad2e6"
 [exercises.part07-03_fractions]
 id = 273029
 checksum = "2663b23a4209e7245dedb484ac8584c1"
+
+[exercises.part07-04_lottery_numbers]
+id = 273039
+checksum = "53acc1d6ae2300162ad26794a486cf7f"
+
+[exercises.part07-05_password_generator_part_1]
+id = 273028
+checksum = "d434c3f6db036568d35ed587c0c493cb"
+
+[exercises.part07-06_password_generator_part_2]
+id = 273044
+checksum = "0f6d0fb3d833a1401eb4fbcbbc4eec23"
