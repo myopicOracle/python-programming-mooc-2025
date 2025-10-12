@@ -495,3 +495,11 @@ checksum = "d434c3f6db036568d35ed587c0c493cb"
 [exercises.part07-06_password_generator_part_2]
 id = 273044
 checksum = "0f6d0fb3d833a1401eb4fbcbbc4eec23"
+
+[exercises.part07-07_dice_roller]
+id = 273035
+checksum = "d11e7b7a578c57a7b35d4b47bfa61ded"
+
+[exercises.part07-08_random_words]
+id = 273038
+checksum = "a0bc802f27442564165e80ad6c79a962"
