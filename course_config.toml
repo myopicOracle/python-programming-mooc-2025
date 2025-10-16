@@ -511,3 +511,7 @@ checksum = "27d20c141654e3115946ec25b5dafffb"
 [exercises.part07-10_valid_pic]
 id = 273037
 checksum = "547883b55edc9aadad1786fc3ac7ee05"
+
+[exercises.part07-11_screen_time]
+id = 273027
+checksum = "7f8299bea8bf8067e6703e2a82b982c1"
