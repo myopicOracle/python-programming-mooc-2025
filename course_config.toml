@@ -503,3 +503,7 @@ checksum = "d11e7b7a578c57a7b35d4b47bfa61ded"
 [exercises.part07-08_random_words]
 id = 273038
 checksum = "a0bc802f27442564165e80ad6c79a962"
+
+[exercises.part07-09_how_old]
+id = 273040
+checksum = "27d20c141654e3115946ec25b5dafffb"
