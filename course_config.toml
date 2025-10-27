@@ -515,3 +515,31 @@ checksum = "547883b55edc9aadad1786fc3ac7ee05"
 [exercises.part07-11_screen_time]
 id = 273027
 checksum = "7f8299bea8bf8067e6703e2a82b982c1"
+
+[exercises.part07-12_json_files]
+id = 273041
+checksum = "cdb9bafdea65e7eca22c15fef926b193"
+
+[exercises.part07-13_course_statistics]
+id = 273033
+checksum = "df6ec1027c08acfb1ee3ca6ccea36daf"
+
+[exercises.part07-14_who_cheated]
+id = 273036
+checksum = "5dd42233d4452867df18c4f324ef9647"
+
+[exercises.part07-15_who_cheated_2]
+id = 273034
+checksum = "872f68aaaf37df4e83532c31d01f9b08"
+
+[exercises.part07-16_spellchecker_2]
+id = 273043
+checksum = "b50379047603d3c031ae5a7c4a991347"
+
+[exercises.part07-17_string_helper]
+id = 273030
+checksum = "12b0968c95c2ca1ff2446226bac7361a"
+
+[exercises.part07-18_own_programming_language]
+id = 273031
+checksum = "85f451181b069b4e31f6c8b45b800cde"
